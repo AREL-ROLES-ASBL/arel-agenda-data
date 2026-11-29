@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "discord_scheduled_events",
-  "generated_at": "2026-11-28T16:03:55Z",
+  "generated_at": "2026-11-29T15:44:40Z",
   "guild": {
     "id": "1350032902510870538",
     "name": "AREL-Rôles ASBL"
@@ -275,6 +275,11 @@
             "key": "audience",
             "label": "Public visé",
             "value": "Débutant"
+          },
+          {
+            "key": "age",
+            "label": "Âge recommandé",
+            "value": "12 ans et plus"
           },
           {
             "key": "capacity",
