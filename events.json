@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "discord_scheduled_events",
-  "generated_at": "2026-12-01T21:26:51Z",
+  "generated_at": "2026-12-01T22:21:10Z",
   "guild": {
     "id": "1350032902510870538",
     "name": "AREL-Rôles ASBL"
@@ -585,7 +585,7 @@
           {
             "key": "capacity",
             "label": "Places",
-            "value": "7 personnes"
+            "value": "4 personnes"
           },
           {
             "key": "sessions",
@@ -594,8 +594,8 @@
           }
         ],
         "capacity": {
-          "minimum": 3,
-          "maximum": 7
+          "minimum": 1,
+          "maximum": 4
         },
         "sessions": {
           "minimum": 4,
