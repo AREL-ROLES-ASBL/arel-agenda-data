@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "discord_scheduled_events",
-  "generated_at": "2026-12-02T18:47:34Z",
+  "generated_at": "2026-12-02T21:16:44Z",
   "guild": {
     "id": "1350032902510870538",
     "name": "AREL-Rôles ASBL"
@@ -228,7 +228,7 @@
           "maximum": 1
         },
         "publish": true,
-        "full_manual": false
+        "full_manual": true
       }
     },
     {
