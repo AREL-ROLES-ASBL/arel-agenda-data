@@ -1,0 +1,138 @@
+{
+  "event": {
+    "arel": {
+      "capacity": {
+        "maximum": 6,
+        "minimum": 5
+      },
+      "category": "Initiation",
+      "details": [
+        {
+          "key": "universe",
+          "label": "Jeu de rôle",
+          "value": "Donjons & Dragons 5e"
+        },
+        {
+          "key": "setting",
+          "label": "Cadre",
+          "value": "Médiéval fantastique"
+        },
+        {
+          "key": "audience",
+          "label": "Public visé",
+          "value": "Débutant"
+        },
+        {
+          "key": "age",
+          "label": "Âge recommandé",
+          "value": "12 ans et plus"
+        },
+        {
+          "key": "capacity",
+          "label": "Places",
+          "value": "6 personnes"
+        },
+        {
+          "key": "sessions",
+          "label": "Durée estimée",
+          "value": "1 séance"
+        }
+      ],
+      "full_manual": false,
+      "publish": true,
+      "sessions": {
+        "maximum": 1,
+        "minimum": 1
+      }
+    },
+    "description": "ceci est un test",
+    "entity_type": "external",
+    "location": "test",
+    "name": "test",
+    "status": "scheduled",
+    "url": "https://discord.com/events/1350032902510870538/1576244801022595093"
+  },
+  "event_id": "1576244801022595093",
+  "guild_id": "1350032902510870538",
+  "image": {
+    "path": "history/images/1576244801022595093/a90ff5497f60c5d6c6376e9a45402881bad140258972dbd4cdb1c76e73df68f6.png",
+    "sha256": "a90ff5497f60c5d6c6376e9a45402881bad140258972dbd4cdb1c76e73df68f6",
+    "source_path": "/guild-events/1576244801022595093/4213622f19a80653f41b322b1b6b6624.png",
+    "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1576244801022595093/a90ff5497f60c5d6c6376e9a45402881bad140258972dbd4cdb1c76e73df68f6.png"
+  },
+  "occurrences": {
+    "2026-11-28T16:00:00Z": {
+      "details": {
+        "arel": {
+          "capacity": {
+            "maximum": 6,
+            "minimum": 5
+          },
+          "category": "Initiation",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant"
+            },
+            {
+              "key": "age",
+              "label": "Âge recommandé",
+              "value": "12 ans et plus"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "1 séance"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 1,
+            "minimum": 1
+          }
+        },
+        "description": "ceci est un test",
+        "entity_type": "external",
+        "location": "test",
+        "name": "test",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1576244801022595093"
+      },
+      "end_time": "2026-11-28T18:00:00Z",
+      "first_observed_at": "2026-11-28T14:36:03Z",
+      "image": {
+        "path": "history/images/1576244801022595093/a90ff5497f60c5d6c6376e9a45402881bad140258972dbd4cdb1c76e73df68f6.png",
+        "sha256": "a90ff5497f60c5d6c6376e9a45402881bad140258972dbd4cdb1c76e73df68f6",
+        "source_path": "/guild-events/1576244801022595093/4213622f19a80653f41b322b1b6b6624.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1576244801022595093/a90ff5497f60c5d6c6376e9a45402881bad140258972dbd4cdb1c76e73df68f6.png"
+      },
+      "last_observed_at": "2026-11-28T15:18:18Z",
+      "locked": true,
+      "original_start_time": "2026-11-28T16:00:00Z",
+      "source": "github_events_json_history",
+      "source_commit_sha": "d8db114c4657299bd39dabd5db86d49462917443",
+      "start_time": "2026-11-28T16:00:00Z",
+      "status": "scheduled"
+    }
+  },
+  "recurrence": null,
+  "schema_version": 1,
+  "updated_at": "2026-12-03T14:33:02Z"
+}
