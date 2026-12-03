@@ -57,6 +57,47 @@
     "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/186b63d48b2c6ba62883b12f3878cf59b21419c0bd6ad8b4e41c3a588c5697e1.png"
   },
   "occurrences": {
+    "2026-11-26T18:30:00Z": {
+      "details": {
+        "arel": {
+          "audience": "Tous niveaux",
+          "capacity": {
+            "maximum": 6,
+            "minimum": 4
+          },
+          "category": "Campagne",
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          },
+          "setting": "Médiéval fantastique",
+          "universe": "Donjons & Dragons 5e"
+        },
+        "description": "C'est reparti pour la suite de la Campagne débutée la saison passée.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Groupe 3 : Suite de la Campagne \"Le Festin du Prince\"",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556578910592958535"
+      },
+      "end_time": "2026-11-26T22:30:00Z",
+      "first_observed_at": "2026-11-19T12:12:56Z",
+      "image": {
+        "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
+        "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png"
+      },
+      "last_observed_at": "2026-11-25T21:30:33Z",
+      "locked": true,
+      "original_start_time": "2026-11-26T18:30:00Z",
+      "source": "github_events_json_history",
+      "source_commit_sha": "161aca9ce69dbc1449b05981f1a0f7d77fd22fbb",
+      "start_time": "2026-11-26T18:30:00Z",
+      "status": "scheduled"
+    },
     "2026-12-10T18:30:00Z": {
       "details": {
         "arel": {
@@ -644,5 +685,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T13:45:00Z"
+  "updated_at": "2026-12-03T14:33:02Z"
 }
