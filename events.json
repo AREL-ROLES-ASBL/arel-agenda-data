@@ -1,86 +1,12 @@
 {
   "schema_version": 2,
   "source": "discord_scheduled_events",
-  "generated_at": "2026-12-03T18:30:38Z",
+  "generated_at": "2026-12-03T22:30:37Z",
   "guild": {
     "id": "1350032902510870538",
     "name": "AREL-Rôles ASBL"
   },
   "events": [
-    {
-      "id": "1556579921382350958",
-      "name": "Campagne \"Les enfants disparus\"",
-      "description": "Bienvenue dans cette nouvelle campagne pour joueurs de niveau 1.",
-      "url": "https://discord.com/events/1350032902510870538/1556579921382350958",
-      "status": "active",
-      "entity_type": "external",
-      "start_time": "2026-12-03T18:30:00Z",
-      "end_time": "2026-12-03T22:30:00Z",
-      "location": "Maison des Jeunes, 40 Rue de la Caserne, 6700 Arlon",
-      "channel": null,
-      "cover_image_url": "https://cdn.discordapp.com/guild-events/1556579921382350958/ce0ef0e55d480b11b1468a389ab3a930.png?size=1024",
-      "interested_count": 6,
-      "creator_id": "1350031960923177001",
-      "recurrence": {
-        "rule": {
-          "start": "2026-11-05T18:30:00+00:00",
-          "end": null,
-          "frequency": 2,
-          "interval": 2,
-          "by_weekday": [
-            3
-          ],
-          "by_n_weekday": null,
-          "by_month": null,
-          "by_month_day": null,
-          "by_year_day": null,
-          "count": null
-        },
-        "exceptions": [],
-        "exceptions_available": true
-      },
-      "arel": {
-        "category": "Campagne",
-        "details": [
-          {
-            "key": "universe",
-            "label": "Jeu de rôle",
-            "value": "Donjons & Dragons 5e"
-          },
-          {
-            "key": "setting",
-            "label": "Cadre",
-            "value": "Médiéval Fantaisie"
-          },
-          {
-            "key": "audience",
-            "label": "Public visé",
-            "value": "Débutant, Confirmé"
-          },
-          {
-            "key": "capacity",
-            "label": "Places",
-            "value": "7 personnes"
-          },
-          {
-            "key": "sessions",
-            "label": "Durée estimée",
-            "value": "7 séances"
-          }
-        ],
-        "capacity": {
-          "minimum": 4,
-          "maximum": 7
-        },
-        "sessions": {
-          "minimum": 7,
-          "maximum": 7
-        },
-        "publish": true,
-        "archivable": true,
-        "full_manual": true
-      }
-    },
     {
       "id": "1556626125738868839",
       "name": "Campagne Wrath & Glory",
@@ -533,6 +459,80 @@
         "sessions": {
           "minimum": 30,
           "maximum": 30
+        },
+        "publish": true,
+        "archivable": true,
+        "full_manual": true
+      }
+    },
+    {
+      "id": "1556579921382350958",
+      "name": "Campagne \"Les enfants disparus\"",
+      "description": "Bienvenue dans cette nouvelle campagne pour joueurs de niveau 1.",
+      "url": "https://discord.com/events/1350032902510870538/1556579921382350958",
+      "status": "scheduled",
+      "entity_type": "external",
+      "start_time": "2026-12-17T18:30:00Z",
+      "end_time": "2026-12-17T22:30:00Z",
+      "location": "Maison des Jeunes, 40 Rue de la Caserne, 6700 Arlon",
+      "channel": null,
+      "cover_image_url": "https://cdn.discordapp.com/guild-events/1556579921382350958/ce0ef0e55d480b11b1468a389ab3a930.png?size=1024",
+      "interested_count": 6,
+      "creator_id": "1350031960923177001",
+      "recurrence": {
+        "rule": {
+          "start": "2026-11-05T18:30:00+00:00",
+          "end": null,
+          "frequency": 2,
+          "interval": 2,
+          "by_weekday": [
+            3
+          ],
+          "by_n_weekday": null,
+          "by_month": null,
+          "by_month_day": null,
+          "by_year_day": null,
+          "count": null
+        },
+        "exceptions": [],
+        "exceptions_available": true
+      },
+      "arel": {
+        "category": "Campagne",
+        "details": [
+          {
+            "key": "universe",
+            "label": "Jeu de rôle",
+            "value": "Donjons & Dragons 5e"
+          },
+          {
+            "key": "setting",
+            "label": "Cadre",
+            "value": "Médiéval Fantaisie"
+          },
+          {
+            "key": "audience",
+            "label": "Public visé",
+            "value": "Débutant, Confirmé"
+          },
+          {
+            "key": "capacity",
+            "label": "Places",
+            "value": "7 personnes"
+          },
+          {
+            "key": "sessions",
+            "label": "Durée estimée",
+            "value": "7 séances"
+          }
+        ],
+        "capacity": {
+          "minimum": 4,
+          "maximum": 7
+        },
+        "sessions": {
+          "minimum": 7,
+          "maximum": 7
         },
         "publish": true,
         "archivable": true,
