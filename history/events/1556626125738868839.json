@@ -57,6 +57,46 @@
     "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png"
   },
   "occurrences": {
+    "2026-11-20T17:00:00Z": {
+      "details": {
+        "arel": {
+          "audience": "Débutant, Confirmé",
+          "capacity": {
+            "maximum": 5,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "publish": true,
+          "sessions": {
+            "maximum": 20,
+            "minimum": 20
+          },
+          "setting": "SF dans l'univers de Warhammer 40k",
+          "universe": "Wrath & Glory"
+        },
+        "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Campagne Wrath & Glory",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+      },
+      "end_time": "2026-11-20T22:00:00Z",
+      "first_observed_at": "2026-11-19T14:43:41Z",
+      "image": {
+        "path": "history/images/1556626125738868839/fc3dce70c386a8d61fcd62c95475a23fb1a1cf5d30f9387bd9e2f984fe23abb7.png",
+        "sha256": "fc3dce70c386a8d61fcd62c95475a23fb1a1cf5d30f9387bd9e2f984fe23abb7",
+        "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/fc3dce70c386a8d61fcd62c95475a23fb1a1cf5d30f9387bd9e2f984fe23abb7.png"
+      },
+      "last_observed_at": "2026-11-19T18:19:07Z",
+      "locked": true,
+      "original_start_time": "2026-11-20T17:00:00Z",
+      "source": "github_events_json_history",
+      "source_commit_sha": "8b13a56519d25d94a13f177d1502f665b021f73a",
+      "start_time": "2026-11-20T18:00:00Z",
+      "status": "moved"
+    },
     "2026-12-04T17:00:00Z": {
       "details": {
         "arel": {
@@ -661,5 +701,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T13:45:00Z"
+  "updated_at": "2026-12-03T14:03:31Z"
 }
