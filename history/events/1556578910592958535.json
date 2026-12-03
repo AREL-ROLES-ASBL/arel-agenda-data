@@ -51,10 +51,12 @@
   "event_id": "1556578910592958535",
   "guild_id": "1350032902510870538",
   "image": {
-    "path": "history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png",
-    "sha256": "aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c",
+    "height": 210,
+    "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+    "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
     "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
-    "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png"
+    "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+    "width": 525
   },
   "occurrences": {
     "2026-11-26T18:30:00Z": {
@@ -85,10 +87,12 @@
       "end_time": "2026-11-26T22:30:00Z",
       "first_observed_at": "2026-11-19T12:12:56Z",
       "image": {
-        "path": "history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png",
-        "sha256": "aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c",
+        "height": 210,
+        "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
         "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
-        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png"
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "width": 525
       },
       "last_observed_at": "2026-11-25T21:30:33Z",
       "locked": true,
@@ -151,10 +155,12 @@
       "end_time": "2026-12-10T22:30:00Z",
       "first_observed_at": "2026-12-03T13:45:00Z",
       "image": {
-        "path": "history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png",
-        "sha256": "aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c",
+        "height": 210,
+        "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
         "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
-        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png"
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "width": 525
       },
       "locked": false,
       "original_start_time": "2026-12-10T18:30:00Z",
@@ -214,10 +220,12 @@
       "end_time": "2026-12-24T22:30:00Z",
       "first_observed_at": "2026-12-03T13:45:00Z",
       "image": {
-        "path": "history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png",
-        "sha256": "aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c",
+        "height": 210,
+        "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
         "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
-        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png"
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "width": 525
       },
       "locked": false,
       "original_start_time": "2026-12-24T18:30:00Z",
@@ -277,10 +285,12 @@
       "end_time": "2027-01-07T22:30:00Z",
       "first_observed_at": "2026-12-03T13:45:00Z",
       "image": {
-        "path": "history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png",
-        "sha256": "aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c",
+        "height": 210,
+        "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
         "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
-        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png"
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "width": 525
       },
       "locked": false,
       "original_start_time": "2027-01-07T18:30:00Z",
@@ -340,10 +350,12 @@
       "end_time": "2027-01-21T22:30:00Z",
       "first_observed_at": "2026-12-03T13:45:00Z",
       "image": {
-        "path": "history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png",
-        "sha256": "aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c",
+        "height": 210,
+        "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
         "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
-        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png"
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "width": 525
       },
       "locked": false,
       "original_start_time": "2027-01-21T18:30:00Z",
@@ -403,10 +415,12 @@
       "end_time": "2027-02-04T22:30:00Z",
       "first_observed_at": "2026-12-03T13:45:00Z",
       "image": {
-        "path": "history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png",
-        "sha256": "aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c",
+        "height": 210,
+        "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
         "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
-        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png"
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "width": 525
       },
       "locked": false,
       "original_start_time": "2027-02-04T18:30:00Z",
@@ -466,10 +480,12 @@
       "end_time": "2027-02-18T22:30:00Z",
       "first_observed_at": "2026-12-03T13:45:00Z",
       "image": {
-        "path": "history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png",
-        "sha256": "aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c",
+        "height": 210,
+        "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
         "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
-        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png"
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "width": 525
       },
       "locked": false,
       "original_start_time": "2027-02-18T18:30:00Z",
@@ -529,10 +545,12 @@
       "end_time": "2027-03-04T22:30:00Z",
       "first_observed_at": "2026-12-03T13:45:00Z",
       "image": {
-        "path": "history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png",
-        "sha256": "aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c",
+        "height": 210,
+        "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
         "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
-        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png"
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "width": 525
       },
       "locked": false,
       "original_start_time": "2027-03-04T18:30:00Z",
@@ -592,10 +610,12 @@
       "end_time": "2027-03-18T22:30:00Z",
       "first_observed_at": "2026-12-03T13:45:00Z",
       "image": {
-        "path": "history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png",
-        "sha256": "aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c",
+        "height": 210,
+        "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
         "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
-        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png"
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "width": 525
       },
       "locked": false,
       "original_start_time": "2027-03-18T18:30:00Z",
@@ -655,10 +675,12 @@
       "end_time": "2027-04-01T22:30:00Z",
       "first_observed_at": "2026-12-03T13:45:00Z",
       "image": {
-        "path": "history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png",
-        "sha256": "aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c",
+        "height": 210,
+        "path": "history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "sha256": "50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5",
         "source_path": "/guild-events/1556578910592958535/7ce6cc8d309eeee980e4a553ced0a624.png",
-        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/aa975265e04f46bea8f78d1df721ee68237891777fdd072527871ec1fc0fe46c.png"
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556578910592958535/50e4c70927db152560a6eb804c259b50da89ae8e2b555393f99f6a0ede9033e5.png",
+        "width": 525
       },
       "locked": false,
       "original_start_time": "2027-04-01T18:30:00Z",
@@ -685,5 +707,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:34:45Z"
+  "updated_at": "2026-12-03T14:54:09Z"
 }
