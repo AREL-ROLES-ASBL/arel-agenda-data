@@ -1,0 +1,78 @@
+{
+  "event": {
+    "arel": {
+      "audience": "Tous niveaux",
+      "capacity": {
+        "maximum": 1,
+        "minimum": 1
+      },
+      "category": "One-shot",
+      "publish": true,
+      "sessions": {
+        "maximum": 1,
+        "minimum": 1
+      },
+      "setting": "Médiéval fantastique",
+      "universe": "Donjons & Dragons 5e"
+    },
+    "description": "📅 **Les 21 et 22 novembre 2026**\n\nVous aimez les jeux, l'aventure et l'imaginaire ? Venez nous retrouver ce week-end au **Arlon Game Festival** !\n\nDurant ces deux journées, les Maîtres de Jeu d'AREL-Rôles vous proposeront de **courtes initiations à Donjons & Dragons**.\n\nL'occasion idéale de découvrir le jeu de rôle, d'incarner un personnage, de lancer quelques dés et de vivre vos premières aventures dans un univers fantastique !\n\n⚔️ **Aucune expérience nécessaire !**\nQue vous soyez curieux, débutant ou joueur confirmé, passez nous voir !\n\nNous vous attendons nombreux pour partager un moment de jeu et de convivialité !\n\n**AREL-Rôles – Le jeu de rôle à Arlon.**",
+    "entity_type": "external",
+    "location": "Hall Polyvalent d'Arlon",
+    "name": "🎲 AREL-RÔLES SERA AU ARLON GAME FESTIVAL !",
+    "status": "scheduled",
+    "url": "https://discord.com/events/1350032902510870538/1571821433347112981"
+  },
+  "event_id": "1571821433347112981",
+  "guild_id": "1350032902510870538",
+  "image": {
+    "path": "history/images/1571821433347112981/5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a.png",
+    "sha256": "5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a",
+    "source_path": "/guild-events/1571821433347112981/19d42d7785696b92c94555a1242debaa.png",
+    "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1571821433347112981/5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a.png"
+  },
+  "occurrences": {
+    "2026-11-21T09:00:00Z": {
+      "details": {
+        "arel": {
+          "audience": "Tous niveaux",
+          "capacity": {
+            "maximum": 1,
+            "minimum": 1
+          },
+          "category": "One-shot",
+          "publish": true,
+          "sessions": {
+            "maximum": 1,
+            "minimum": 1
+          },
+          "setting": "Médiéval fantastique",
+          "universe": "Donjons & Dragons 5e"
+        },
+        "description": "📅 **Les 21 et 22 novembre 2026**\n\nVous aimez les jeux, l'aventure et l'imaginaire ? Venez nous retrouver ce week-end au **Arlon Game Festival** !\n\nDurant ces deux journées, les Maîtres de Jeu d'AREL-Rôles vous proposeront de **courtes initiations à Donjons & Dragons**.\n\nL'occasion idéale de découvrir le jeu de rôle, d'incarner un personnage, de lancer quelques dés et de vivre vos premières aventures dans un univers fantastique !\n\n⚔️ **Aucune expérience nécessaire !**\nQue vous soyez curieux, débutant ou joueur confirmé, passez nous voir !\n\nNous vous attendons nombreux pour partager un moment de jeu et de convivialité !\n\n**AREL-Rôles – Le jeu de rôle à Arlon.**",
+        "entity_type": "external",
+        "location": "Hall Polyvalent d'Arlon",
+        "name": "🎲 AREL-RÔLES SERA AU ARLON GAME FESTIVAL !",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1571821433347112981"
+      },
+      "end_time": "2026-11-22T17:00:00Z",
+      "first_observed_at": "2026-11-19T12:15:46Z",
+      "image": {
+        "path": "history/images/1571821433347112981/5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a.png",
+        "sha256": "5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a",
+        "source_path": "/guild-events/1571821433347112981/19d42d7785696b92c94555a1242debaa.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1571821433347112981/5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a.png"
+      },
+      "last_observed_at": "2026-11-20T21:00:40Z",
+      "locked": true,
+      "original_start_time": "2026-11-21T09:00:00Z",
+      "source": "github_events_json_history",
+      "source_commit_sha": "f47064b2e399876b75a2054c07b32c9168f301d4",
+      "start_time": "2026-11-21T09:00:00Z",
+      "status": "scheduled"
+    }
+  },
+  "recurrence": null,
+  "schema_version": 1,
+  "updated_at": "2026-12-03T14:33:02Z"
+}
