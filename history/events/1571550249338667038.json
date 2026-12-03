@@ -1,0 +1,137 @@
+{
+  "event": {
+    "arel": {
+      "archivable": true,
+      "capacity": {
+        "maximum": 6,
+        "minimum": 3
+      },
+      "category": "Initiation",
+      "details": [
+        {
+          "key": "universe",
+          "label": "Jeu de rôle",
+          "value": "Donjons & Dragons 5e"
+        },
+        {
+          "key": "setting",
+          "label": "Cadre",
+          "value": "Médiéval fantastique"
+        },
+        {
+          "key": "audience",
+          "label": "Public visé",
+          "value": "Débutant"
+        },
+        {
+          "key": "age",
+          "label": "Âge recommandé",
+          "value": "12 ans et plus"
+        },
+        {
+          "key": "capacity",
+          "label": "Places",
+          "value": "6 personnes"
+        },
+        {
+          "key": "sessions",
+          "label": "Durée estimée",
+          "value": "1 séance"
+        }
+      ],
+      "full_manual": true,
+      "publish": true,
+      "sessions": {
+        "maximum": 1,
+        "minimum": 1
+      }
+    },
+    "description": "Vous avez toujours voulu découvrir l'univers du jeu de rôle, incarner un héros, explorer des mondes fantastiques et vivre des aventures extraordinaires ?\n\nAREL-Rôles vous donne rendez-vous chez Canard Paon !\n\n📅 Samedi 5 décembre 2026\n🕜 De 13h30 à 17h30\n📍 Chez Canard Paon\n\nNous vous proposons une initiation gratuite au jeu de rôle pour découvrir Donjons & Dragons dans une ambiance conviviale et accessible à tous.\n\nAucune expérience préalable n'est nécessaire ! Que vous soyez curieux, débutant ou simplement tenté par l'aventure, nos Maîtres de Jeu vous guideront pas à pas.\n\nParticipation entièrement gratuite !\n\n📩 Inscription obligatoire : arel.roles@gmail.com\n\nVenez tenter l'aventure avec AREL-Rôles !",
+    "entity_type": "external",
+    "location": "Canard Paon, rue de Neufchâteau 153 A, 6700 Arlon",
+    "name": "🎲 ENVIE DE DÉCOUVRIR DONJONS & DRAGONS ?",
+    "status": "scheduled",
+    "url": "https://discord.com/events/1350032902510870538/1571550249338667038"
+  },
+  "event_id": "1571550249338667038",
+  "guild_id": "1350032902510870538",
+  "image": {
+    "path": "history/images/1571550249338667038/5942931a39ba7c413ae9eca12bdc3df3949b0bf393200a8825804ba22b14e72c.png",
+    "sha256": "5942931a39ba7c413ae9eca12bdc3df3949b0bf393200a8825804ba22b14e72c",
+    "source_path": "/guild-events/1571550249338667038/aca15aacf093e8df221f097b00a3b585.png",
+    "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1571550249338667038/5942931a39ba7c413ae9eca12bdc3df3949b0bf393200a8825804ba22b14e72c.png"
+  },
+  "occurrences": {
+    "2026-12-05T12:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Initiation",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant"
+            },
+            {
+              "key": "age",
+              "label": "Âge recommandé",
+              "value": "12 ans et plus"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "1 séance"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 1,
+            "minimum": 1
+          }
+        },
+        "description": "Vous avez toujours voulu découvrir l'univers du jeu de rôle, incarner un héros, explorer des mondes fantastiques et vivre des aventures extraordinaires ?\n\nAREL-Rôles vous donne rendez-vous chez Canard Paon !\n\n📅 Samedi 5 décembre 2026\n🕜 De 13h30 à 17h30\n📍 Chez Canard Paon\n\nNous vous proposons une initiation gratuite au jeu de rôle pour découvrir Donjons & Dragons dans une ambiance conviviale et accessible à tous.\n\nAucune expérience préalable n'est nécessaire ! Que vous soyez curieux, débutant ou simplement tenté par l'aventure, nos Maîtres de Jeu vous guideront pas à pas.\n\nParticipation entièrement gratuite !\n\n📩 Inscription obligatoire : arel.roles@gmail.com\n\nVenez tenter l'aventure avec AREL-Rôles !",
+        "entity_type": "external",
+        "location": "Canard Paon, rue de Neufchâteau 153 A, 6700 Arlon",
+        "name": "🎲 ENVIE DE DÉCOUVRIR DONJONS & DRAGONS ?",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1571550249338667038"
+      },
+      "end_time": "2026-12-05T16:30:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1571550249338667038/5942931a39ba7c413ae9eca12bdc3df3949b0bf393200a8825804ba22b14e72c.png",
+        "sha256": "5942931a39ba7c413ae9eca12bdc3df3949b0bf393200a8825804ba22b14e72c",
+        "source_path": "/guild-events/1571550249338667038/aca15aacf093e8df221f097b00a3b585.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1571550249338667038/5942931a39ba7c413ae9eca12bdc3df3949b0bf393200a8825804ba22b14e72c.png"
+      },
+      "locked": false,
+      "original_start_time": "2026-12-05T12:30:00Z",
+      "start_time": "2026-12-05T12:30:00Z",
+      "status": "scheduled"
+    }
+  },
+  "recurrence": null,
+  "schema_version": 1,
+  "updated_at": "2026-12-03T13:45:00Z"
+}
