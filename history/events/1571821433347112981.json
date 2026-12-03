@@ -25,10 +25,10 @@
   "event_id": "1571821433347112981",
   "guild_id": "1350032902510870538",
   "image": {
-    "path": "history/images/1571821433347112981/5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a.png",
-    "sha256": "5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a",
+    "path": "history/images/1571821433347112981/494a2119df56bcb8f2c3fb601acc06f700b8ff2913f7bc5ca4f234a6ee2e0b73.png",
+    "sha256": "494a2119df56bcb8f2c3fb601acc06f700b8ff2913f7bc5ca4f234a6ee2e0b73",
     "source_path": "/guild-events/1571821433347112981/19d42d7785696b92c94555a1242debaa.png",
-    "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1571821433347112981/5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a.png"
+    "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1571821433347112981/494a2119df56bcb8f2c3fb601acc06f700b8ff2913f7bc5ca4f234a6ee2e0b73.png"
   },
   "occurrences": {
     "2026-11-21T09:00:00Z": {
@@ -58,10 +58,10 @@
       "end_time": "2026-11-22T17:00:00Z",
       "first_observed_at": "2026-11-19T12:15:46Z",
       "image": {
-        "path": "history/images/1571821433347112981/5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a.png",
-        "sha256": "5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a",
+        "path": "history/images/1571821433347112981/494a2119df56bcb8f2c3fb601acc06f700b8ff2913f7bc5ca4f234a6ee2e0b73.png",
+        "sha256": "494a2119df56bcb8f2c3fb601acc06f700b8ff2913f7bc5ca4f234a6ee2e0b73",
         "source_path": "/guild-events/1571821433347112981/19d42d7785696b92c94555a1242debaa.png",
-        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1571821433347112981/5ae8dd7bc6d49a5354cb93dc72b0824804e6b3302c58df164b0984259dd46e6a.png"
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1571821433347112981/494a2119df56bcb8f2c3fb601acc06f700b8ff2913f7bc5ca4f234a6ee2e0b73.png"
       },
       "last_observed_at": "2026-11-20T21:00:40Z",
       "locked": true,
@@ -74,5 +74,5 @@
   },
   "recurrence": null,
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:33:02Z"
+  "updated_at": "2026-12-03T14:35:09Z"
 }
