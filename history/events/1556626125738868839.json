@@ -1,0 +1,665 @@
+{
+  "event": {
+    "arel": {
+      "archivable": true,
+      "capacity": {
+        "maximum": 5,
+        "minimum": 3
+      },
+      "category": "Campagne",
+      "details": [
+        {
+          "key": "universe",
+          "label": "Jeu de rôle",
+          "value": "Wrath & Glory - Warhammer 40000"
+        },
+        {
+          "key": "setting",
+          "label": "Cadre",
+          "value": "SF dans l'univers de Warhammer 40k"
+        },
+        {
+          "key": "audience",
+          "label": "Public visé",
+          "value": "Débutant, Confirmé"
+        },
+        {
+          "key": "capacity",
+          "label": "Places",
+          "value": "5 personnes"
+        },
+        {
+          "key": "sessions",
+          "label": "Durée estimée",
+          "value": "20 séances"
+        }
+      ],
+      "full_manual": false,
+      "publish": true,
+      "sessions": {
+        "maximum": 20,
+        "minimum": 20
+      }
+    },
+    "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+    "entity_type": "external",
+    "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+    "name": "Campagne Wrath & Glory",
+    "status": "scheduled",
+    "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+  },
+  "event_id": "1556626125738868839",
+  "guild_id": "1350032902510870538",
+  "image": {
+    "path": "history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png",
+    "sha256": "3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f",
+    "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+    "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png"
+  },
+  "occurrences": {
+    "2026-12-04T17:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 5,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Wrath & Glory - Warhammer 40000"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "SF dans l'univers de Warhammer 40k"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant, Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "5 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "20 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 20,
+            "minimum": 20
+          }
+        },
+        "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Campagne Wrath & Glory",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+      },
+      "end_time": "2026-12-04T22:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png",
+        "sha256": "3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f",
+        "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png"
+      },
+      "locked": false,
+      "original_start_time": "2026-12-04T17:00:00Z",
+      "start_time": "2026-12-04T18:00:00Z",
+      "status": "moved"
+    },
+    "2026-12-18T17:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 5,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Wrath & Glory - Warhammer 40000"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "SF dans l'univers de Warhammer 40k"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant, Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "5 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "20 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 20,
+            "minimum": 20
+          }
+        },
+        "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Campagne Wrath & Glory",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+      },
+      "end_time": "2026-12-18T21:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png",
+        "sha256": "3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f",
+        "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png"
+      },
+      "locked": false,
+      "original_start_time": "2026-12-18T17:00:00Z",
+      "start_time": "2026-12-18T17:00:00Z",
+      "status": "scheduled"
+    },
+    "2027-01-01T17:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 5,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Wrath & Glory - Warhammer 40000"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "SF dans l'univers de Warhammer 40k"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant, Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "5 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "20 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 20,
+            "minimum": 20
+          }
+        },
+        "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Campagne Wrath & Glory",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+      },
+      "end_time": "2027-01-01T21:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png",
+        "sha256": "3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f",
+        "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-01-01T17:00:00Z",
+      "start_time": "2027-01-01T17:00:00Z",
+      "status": "cancelled"
+    },
+    "2027-01-15T17:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 5,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Wrath & Glory - Warhammer 40000"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "SF dans l'univers de Warhammer 40k"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant, Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "5 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "20 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 20,
+            "minimum": 20
+          }
+        },
+        "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Campagne Wrath & Glory",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+      },
+      "end_time": "2027-01-15T21:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png",
+        "sha256": "3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f",
+        "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-01-15T17:00:00Z",
+      "start_time": "2027-01-15T17:00:00Z",
+      "status": "scheduled"
+    },
+    "2027-01-29T17:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 5,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Wrath & Glory - Warhammer 40000"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "SF dans l'univers de Warhammer 40k"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant, Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "5 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "20 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 20,
+            "minimum": 20
+          }
+        },
+        "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Campagne Wrath & Glory",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+      },
+      "end_time": "2027-01-29T21:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png",
+        "sha256": "3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f",
+        "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-01-29T17:00:00Z",
+      "start_time": "2027-01-29T17:00:00Z",
+      "status": "scheduled"
+    },
+    "2027-02-12T17:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 5,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Wrath & Glory - Warhammer 40000"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "SF dans l'univers de Warhammer 40k"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant, Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "5 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "20 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 20,
+            "minimum": 20
+          }
+        },
+        "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Campagne Wrath & Glory",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+      },
+      "end_time": "2027-02-12T21:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png",
+        "sha256": "3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f",
+        "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-02-12T17:00:00Z",
+      "start_time": "2027-02-12T17:00:00Z",
+      "status": "scheduled"
+    },
+    "2027-02-26T17:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 5,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Wrath & Glory - Warhammer 40000"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "SF dans l'univers de Warhammer 40k"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant, Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "5 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "20 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 20,
+            "minimum": 20
+          }
+        },
+        "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Campagne Wrath & Glory",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+      },
+      "end_time": "2027-02-26T21:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png",
+        "sha256": "3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f",
+        "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-02-26T17:00:00Z",
+      "start_time": "2027-02-26T17:00:00Z",
+      "status": "scheduled"
+    },
+    "2027-03-12T17:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 5,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Wrath & Glory - Warhammer 40000"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "SF dans l'univers de Warhammer 40k"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant, Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "5 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "20 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 20,
+            "minimum": 20
+          }
+        },
+        "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Campagne Wrath & Glory",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+      },
+      "end_time": "2027-03-12T21:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png",
+        "sha256": "3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f",
+        "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-03-12T17:00:00Z",
+      "start_time": "2027-03-12T17:00:00Z",
+      "status": "scheduled"
+    },
+    "2027-03-26T17:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 5,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Wrath & Glory - Warhammer 40000"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "SF dans l'univers de Warhammer 40k"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant, Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "5 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "20 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 20,
+            "minimum": 20
+          }
+        },
+        "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Campagne Wrath & Glory",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+      },
+      "end_time": "2027-03-26T21:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png",
+        "sha256": "3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f",
+        "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/3f18fe790353914a86edb8e6f1d8a307267a7989289998b39e16974cbb96156f.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-03-26T17:00:00Z",
+      "start_time": "2027-03-26T17:00:00Z",
+      "status": "scheduled"
+    }
+  },
+  "recurrence": {
+    "exceptions": [
+      {
+        "event_exception_id": "1578455846092800000",
+        "event_id": "1556626125738868839",
+        "is_canceled": false,
+        "original_start_time": "2026-12-04T17:00:00Z",
+        "scheduled_end_time": null,
+        "scheduled_start_time": "2026-12-04T18:00:00+00:00"
+      },
+      {
+        "event_exception_id": "1588602706329600000",
+        "event_id": "1556626125738868839",
+        "is_canceled": true,
+        "original_start_time": "2027-01-01T17:00:00Z",
+        "scheduled_end_time": null,
+        "scheduled_start_time": null
+      }
+    ],
+    "exceptions_available": true,
+    "rule": {
+      "by_month": null,
+      "by_month_day": null,
+      "by_n_weekday": null,
+      "by_weekday": [
+        4
+      ],
+      "by_year_day": null,
+      "count": null,
+      "end": null,
+      "frequency": 2,
+      "interval": 2,
+      "start": "2026-10-23T17:00:00+00:00"
+    }
+  },
+  "schema_version": 1,
+  "updated_at": "2026-12-03T13:45:00Z"
+}
