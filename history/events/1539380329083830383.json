@@ -57,6 +57,71 @@
     "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1539380329083830383/3fdf40edc7f977297baa27cf93318b473caf237cb39aa9b94ed953157c740806.png"
   },
   "occurrences": {
+    "2026-12-02T18:30:00Z": {
+      "details": {
+        "arel": {
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "30 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 30,
+            "minimum": 30
+          }
+        },
+        "description": "Préparez vous à affronter les menaces des royaumes lointain",
+        "entity_type": "external",
+        "location": "MJ Arlon",
+        "name": "L'Obélisque Brisé",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1539380329083830383"
+      },
+      "end_time": "2026-12-02T19:30:00Z",
+      "first_observed_at": "2026-12-02T07:47:33Z",
+      "image": {
+        "path": "history/images/1539380329083830383/9302a3419e9b27f3305386ed4e864efe416bd0d3f22cb12fb22e5bdfb7975d9b.png",
+        "sha256": "9302a3419e9b27f3305386ed4e864efe416bd0d3f22cb12fb22e5bdfb7975d9b",
+        "source_path": "/guild-events/1539380329083830383/d6bfc5aaaeae34d9fbea85412b73c5e8.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1539380329083830383/9302a3419e9b27f3305386ed4e864efe416bd0d3f22cb12fb22e5bdfb7975d9b.png"
+      },
+      "last_observed_at": "2026-12-02T07:47:33Z",
+      "locked": true,
+      "original_start_time": "2026-12-02T18:30:00Z",
+      "source": "github_events_json_history",
+      "source_commit_sha": "0fa311f978266091896fc5e363ca370d5b104d62",
+      "start_time": "2026-12-02T18:30:00Z",
+      "status": "cancelled"
+    },
     "2026-12-16T18:30:00Z": {
       "details": {
         "arel": {
@@ -581,5 +646,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T13:45:00Z"
+  "updated_at": "2026-12-03T14:03:31Z"
 }
