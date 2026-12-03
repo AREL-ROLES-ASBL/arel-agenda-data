@@ -57,6 +57,47 @@
     "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png"
   },
   "occurrences": {
+    "2026-11-24T17:30:00Z": {
+      "details": {
+        "arel": {
+          "audience": "Confirmé",
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          },
+          "setting": "Médiéval fantastique",
+          "universe": "Donjons & Dragons 5e"
+        },
+        "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+        "entity_type": "external",
+        "location": "Mj d'Arlon",
+        "name": "Session donjon et dragon débutant",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+      },
+      "end_time": "2026-11-24T21:00:00Z",
+      "first_observed_at": "2026-11-23T21:53:46Z",
+      "image": {
+        "path": "history/images/1556735312749658223/8e0da8b34cbbb7bab944894e57d6197c95f8eb561435d37717c14501620c2469.png",
+        "sha256": "8e0da8b34cbbb7bab944894e57d6197c95f8eb561435d37717c14501620c2469",
+        "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/8e0da8b34cbbb7bab944894e57d6197c95f8eb561435d37717c14501620c2469.png"
+      },
+      "last_observed_at": "2026-11-24T15:20:09Z",
+      "locked": true,
+      "original_start_time": "2026-11-24T17:30:00Z",
+      "source": "github_events_json_history",
+      "source_commit_sha": "a54c6309c7a3cc58984b7244228ecb0cd5f1df0a",
+      "start_time": "2026-11-24T18:30:00Z",
+      "status": "moved"
+    },
     "2026-12-08T17:30:00Z": {
       "details": {
         "arel": {
@@ -653,5 +694,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T13:45:00Z"
+  "updated_at": "2026-12-03T14:03:31Z"
 }
