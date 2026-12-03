@@ -1,0 +1,657 @@
+{
+  "event": {
+    "arel": {
+      "archivable": true,
+      "capacity": {
+        "maximum": 6,
+        "minimum": 3
+      },
+      "category": "Campagne",
+      "details": [
+        {
+          "key": "universe",
+          "label": "Jeu de rôle",
+          "value": "Donjons & Dragons 5e"
+        },
+        {
+          "key": "setting",
+          "label": "Cadre",
+          "value": "Médiéval fantastique"
+        },
+        {
+          "key": "audience",
+          "label": "Public visé",
+          "value": "Confirmé"
+        },
+        {
+          "key": "capacity",
+          "label": "Places",
+          "value": "6 personnes"
+        },
+        {
+          "key": "sessions",
+          "label": "Durée estimée",
+          "value": "6 séances"
+        }
+      ],
+      "full_manual": true,
+      "publish": true,
+      "sessions": {
+        "maximum": 6,
+        "minimum": 6
+      }
+    },
+    "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+    "entity_type": "external",
+    "location": "Mj d'Arlon",
+    "name": "Session donjon et dragon débutant",
+    "status": "scheduled",
+    "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+  },
+  "event_id": "1556735312749658223",
+  "guild_id": "1350032902510870538",
+  "image": {
+    "path": "history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png",
+    "sha256": "4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b",
+    "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+    "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png"
+  },
+  "occurrences": {
+    "2026-12-08T17:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "6 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          }
+        },
+        "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+        "entity_type": "external",
+        "location": "Mj d'Arlon",
+        "name": "Session donjon et dragon débutant",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+      },
+      "end_time": "2026-12-08T21:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png",
+        "sha256": "4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b",
+        "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png"
+      },
+      "locked": false,
+      "original_start_time": "2026-12-08T17:30:00Z",
+      "start_time": "2026-12-08T18:30:00Z",
+      "status": "moved"
+    },
+    "2026-12-22T17:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "6 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          }
+        },
+        "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+        "entity_type": "external",
+        "location": "Mj d'Arlon",
+        "name": "Session donjon et dragon débutant",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+      },
+      "end_time": "2026-12-22T20:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png",
+        "sha256": "4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b",
+        "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png"
+      },
+      "locked": false,
+      "original_start_time": "2026-12-22T17:30:00Z",
+      "start_time": "2026-12-22T17:30:00Z",
+      "status": "scheduled"
+    },
+    "2027-01-05T17:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "6 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          }
+        },
+        "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+        "entity_type": "external",
+        "location": "Mj d'Arlon",
+        "name": "Session donjon et dragon débutant",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+      },
+      "end_time": "2027-01-05T20:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png",
+        "sha256": "4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b",
+        "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-01-05T17:30:00Z",
+      "start_time": "2027-01-05T17:30:00Z",
+      "status": "scheduled"
+    },
+    "2027-01-19T17:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "6 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          }
+        },
+        "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+        "entity_type": "external",
+        "location": "Mj d'Arlon",
+        "name": "Session donjon et dragon débutant",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+      },
+      "end_time": "2027-01-19T20:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png",
+        "sha256": "4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b",
+        "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-01-19T17:30:00Z",
+      "start_time": "2027-01-19T17:30:00Z",
+      "status": "scheduled"
+    },
+    "2027-02-02T17:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "6 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          }
+        },
+        "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+        "entity_type": "external",
+        "location": "Mj d'Arlon",
+        "name": "Session donjon et dragon débutant",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+      },
+      "end_time": "2027-02-02T20:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png",
+        "sha256": "4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b",
+        "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-02-02T17:30:00Z",
+      "start_time": "2027-02-02T17:30:00Z",
+      "status": "scheduled"
+    },
+    "2027-02-16T17:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "6 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          }
+        },
+        "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+        "entity_type": "external",
+        "location": "Mj d'Arlon",
+        "name": "Session donjon et dragon débutant",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+      },
+      "end_time": "2027-02-16T20:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png",
+        "sha256": "4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b",
+        "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-02-16T17:30:00Z",
+      "start_time": "2027-02-16T17:30:00Z",
+      "status": "scheduled"
+    },
+    "2027-03-02T17:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "6 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          }
+        },
+        "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+        "entity_type": "external",
+        "location": "Mj d'Arlon",
+        "name": "Session donjon et dragon débutant",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+      },
+      "end_time": "2027-03-02T20:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png",
+        "sha256": "4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b",
+        "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-03-02T17:30:00Z",
+      "start_time": "2027-03-02T17:30:00Z",
+      "status": "scheduled"
+    },
+    "2027-03-16T17:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "6 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          }
+        },
+        "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+        "entity_type": "external",
+        "location": "Mj d'Arlon",
+        "name": "Session donjon et dragon débutant",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+      },
+      "end_time": "2027-03-16T20:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png",
+        "sha256": "4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b",
+        "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-03-16T17:30:00Z",
+      "start_time": "2027-03-16T17:30:00Z",
+      "status": "scheduled"
+    },
+    "2027-03-30T17:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "6 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          }
+        },
+        "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+        "entity_type": "external",
+        "location": "Mj d'Arlon",
+        "name": "Session donjon et dragon débutant",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+      },
+      "end_time": "2027-03-30T20:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png",
+        "sha256": "4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b",
+        "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/4626a6b84fbec0eb412aa61878bb6a430cf1cb748216412611695f6c24e7256b.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-03-30T17:30:00Z",
+      "start_time": "2027-03-30T17:30:00Z",
+      "status": "scheduled"
+    }
+  },
+  "recurrence": {
+    "exceptions": [
+      {
+        "event_exception_id": "1579912947302400000",
+        "event_id": "1556735312749658223",
+        "is_canceled": false,
+        "original_start_time": "2026-12-08T17:30:00Z",
+        "scheduled_end_time": null,
+        "scheduled_start_time": "2026-12-08T18:30:00+00:00"
+      }
+    ],
+    "exceptions_available": true,
+    "rule": {
+      "by_month": null,
+      "by_month_day": null,
+      "by_n_weekday": null,
+      "by_weekday": [
+        1
+      ],
+      "by_year_day": null,
+      "count": null,
+      "end": null,
+      "frequency": 2,
+      "interval": 2,
+      "start": "2026-10-13T17:30:00+00:00"
+    }
+  },
+  "schema_version": 1,
+  "updated_at": "2026-12-03T13:45:00Z"
+}
