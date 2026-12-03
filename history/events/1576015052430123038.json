@@ -1,0 +1,459 @@
+{
+  "event": {
+    "arel": {
+      "archivable": true,
+      "capacity": {
+        "maximum": 4,
+        "minimum": 1
+      },
+      "category": "Campagne",
+      "details": [
+        {
+          "key": "universe",
+          "label": "Jeu de rôle",
+          "value": "Donjons & Dragons 5e"
+        },
+        {
+          "key": "setting",
+          "label": "Cadre",
+          "value": "Médiéval fantastique"
+        },
+        {
+          "key": "audience",
+          "label": "Public visé",
+          "value": "Débutant"
+        },
+        {
+          "key": "capacity",
+          "label": "Places",
+          "value": "4 personnes"
+        },
+        {
+          "key": "sessions",
+          "label": "Durée estimée",
+          "value": "4 séances"
+        }
+      ],
+      "full_manual": false,
+      "publish": true,
+      "sessions": {
+        "maximum": 4,
+        "minimum": 4
+      }
+    },
+    "description": "Les dragons de l’île aux Tempêtes entraîne les \npersonnages au beau milieu d’une guerre ancestrale \nentre dragons au fil de l’exploration d’une île qui fut \nlongtemps le champ de bataille de prédilection de ces \ncréatures.",
+    "entity_type": "external",
+    "location": "Maison des Jeunes, 40 Rue de la Caserne, 6700 Arlon",
+    "name": "Les dragons de l'îles aux tempêtes",
+    "status": "scheduled",
+    "url": "https://discord.com/events/1350032902510870538/1576015052430123038"
+  },
+  "event_id": "1576015052430123038",
+  "guild_id": "1350032902510870538",
+  "image": {
+    "path": "history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png",
+    "sha256": "f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a",
+    "source_path": "/guild-events/1576015052430123038/67f5e7d75b71baa7dc7d98d25952f67a.png",
+    "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png"
+  },
+  "occurrences": {
+    "2027-01-10T13:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 4,
+            "minimum": 1
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "4 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "4 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 4,
+            "minimum": 4
+          }
+        },
+        "description": "Les dragons de l’île aux Tempêtes entraîne les \npersonnages au beau milieu d’une guerre ancestrale \nentre dragons au fil de l’exploration d’une île qui fut \nlongtemps le champ de bataille de prédilection de ces \ncréatures.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne, 6700 Arlon",
+        "name": "Les dragons de l'îles aux tempêtes",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1576015052430123038"
+      },
+      "end_time": "2027-01-10T17:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png",
+        "sha256": "f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a",
+        "source_path": "/guild-events/1576015052430123038/67f5e7d75b71baa7dc7d98d25952f67a.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-01-10T13:00:00Z",
+      "start_time": "2027-01-10T13:00:00Z",
+      "status": "scheduled"
+    },
+    "2027-01-24T13:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 4,
+            "minimum": 1
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "4 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "4 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 4,
+            "minimum": 4
+          }
+        },
+        "description": "Les dragons de l’île aux Tempêtes entraîne les \npersonnages au beau milieu d’une guerre ancestrale \nentre dragons au fil de l’exploration d’une île qui fut \nlongtemps le champ de bataille de prédilection de ces \ncréatures.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne, 6700 Arlon",
+        "name": "Les dragons de l'îles aux tempêtes",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1576015052430123038"
+      },
+      "end_time": "2027-01-24T17:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png",
+        "sha256": "f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a",
+        "source_path": "/guild-events/1576015052430123038/67f5e7d75b71baa7dc7d98d25952f67a.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-01-24T13:00:00Z",
+      "start_time": "2027-01-24T13:00:00Z",
+      "status": "scheduled"
+    },
+    "2027-02-07T13:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 4,
+            "minimum": 1
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "4 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "4 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 4,
+            "minimum": 4
+          }
+        },
+        "description": "Les dragons de l’île aux Tempêtes entraîne les \npersonnages au beau milieu d’une guerre ancestrale \nentre dragons au fil de l’exploration d’une île qui fut \nlongtemps le champ de bataille de prédilection de ces \ncréatures.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne, 6700 Arlon",
+        "name": "Les dragons de l'îles aux tempêtes",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1576015052430123038"
+      },
+      "end_time": "2027-02-07T17:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png",
+        "sha256": "f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a",
+        "source_path": "/guild-events/1576015052430123038/67f5e7d75b71baa7dc7d98d25952f67a.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-02-07T13:00:00Z",
+      "start_time": "2027-02-07T13:00:00Z",
+      "status": "scheduled"
+    },
+    "2027-02-21T13:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 4,
+            "minimum": 1
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "4 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "4 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 4,
+            "minimum": 4
+          }
+        },
+        "description": "Les dragons de l’île aux Tempêtes entraîne les \npersonnages au beau milieu d’une guerre ancestrale \nentre dragons au fil de l’exploration d’une île qui fut \nlongtemps le champ de bataille de prédilection de ces \ncréatures.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne, 6700 Arlon",
+        "name": "Les dragons de l'îles aux tempêtes",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1576015052430123038"
+      },
+      "end_time": "2027-02-21T17:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png",
+        "sha256": "f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a",
+        "source_path": "/guild-events/1576015052430123038/67f5e7d75b71baa7dc7d98d25952f67a.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-02-21T13:00:00Z",
+      "start_time": "2027-02-21T13:00:00Z",
+      "status": "scheduled"
+    },
+    "2027-03-07T13:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 4,
+            "minimum": 1
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "4 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "4 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 4,
+            "minimum": 4
+          }
+        },
+        "description": "Les dragons de l’île aux Tempêtes entraîne les \npersonnages au beau milieu d’une guerre ancestrale \nentre dragons au fil de l’exploration d’une île qui fut \nlongtemps le champ de bataille de prédilection de ces \ncréatures.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne, 6700 Arlon",
+        "name": "Les dragons de l'îles aux tempêtes",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1576015052430123038"
+      },
+      "end_time": "2027-03-07T17:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png",
+        "sha256": "f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a",
+        "source_path": "/guild-events/1576015052430123038/67f5e7d75b71baa7dc7d98d25952f67a.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-03-07T13:00:00Z",
+      "start_time": "2027-03-07T13:00:00Z",
+      "status": "scheduled"
+    },
+    "2027-03-21T13:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 4,
+            "minimum": 1
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "4 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "4 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 4,
+            "minimum": 4
+          }
+        },
+        "description": "Les dragons de l’île aux Tempêtes entraîne les \npersonnages au beau milieu d’une guerre ancestrale \nentre dragons au fil de l’exploration d’une île qui fut \nlongtemps le champ de bataille de prédilection de ces \ncréatures.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne, 6700 Arlon",
+        "name": "Les dragons de l'îles aux tempêtes",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1576015052430123038"
+      },
+      "end_time": "2027-03-21T17:00:00Z",
+      "first_observed_at": "2026-12-03T13:45:00Z",
+      "image": {
+        "path": "history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png",
+        "sha256": "f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a",
+        "source_path": "/guild-events/1576015052430123038/67f5e7d75b71baa7dc7d98d25952f67a.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1576015052430123038/f313abaa0428fdd2a10921b46bfb875ded0aac1b8ea3b4899b82f1cc6929558a.png"
+      },
+      "locked": false,
+      "original_start_time": "2027-03-21T13:00:00Z",
+      "start_time": "2027-03-21T13:00:00Z",
+      "status": "scheduled"
+    }
+  },
+  "recurrence": {
+    "exceptions": [],
+    "exceptions_available": true,
+    "rule": {
+      "by_month": null,
+      "by_month_day": null,
+      "by_n_weekday": null,
+      "by_weekday": [
+        6
+      ],
+      "by_year_day": null,
+      "count": null,
+      "end": null,
+      "frequency": 2,
+      "interval": 2,
+      "start": "2027-01-10T13:00:00+00:00"
+    }
+  },
+  "schema_version": 1,
+  "updated_at": "2026-12-03T13:45:00Z"
+}
