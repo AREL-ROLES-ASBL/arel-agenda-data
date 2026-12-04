@@ -45,7 +45,7 @@
     "entity_type": "external",
     "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
     "name": "Campagne Wrath & Glory",
-    "status": "scheduled",
+    "status": "active",
     "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
   },
   "event_id": "1556626125738868839",
@@ -213,7 +213,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne Wrath & Glory",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
       },
       "end_time": "2026-12-18T21:00:00Z",
@@ -278,7 +278,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne Wrath & Glory",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
       },
       "end_time": "2027-01-01T21:00:00Z",
@@ -343,7 +343,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne Wrath & Glory",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
       },
       "end_time": "2027-01-15T21:00:00Z",
@@ -408,7 +408,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne Wrath & Glory",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
       },
       "end_time": "2027-01-29T21:00:00Z",
@@ -473,7 +473,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne Wrath & Glory",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
       },
       "end_time": "2027-02-12T21:00:00Z",
@@ -538,7 +538,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne Wrath & Glory",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
       },
       "end_time": "2027-02-26T21:00:00Z",
@@ -603,7 +603,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne Wrath & Glory",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
       },
       "end_time": "2027-03-12T21:00:00Z",
@@ -668,7 +668,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne Wrath & Glory",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
       },
       "end_time": "2027-03-26T21:00:00Z",
@@ -715,5 +715,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-04T17:01:27Z"
+  "updated_at": "2026-12-04T18:00:43Z"
 }
