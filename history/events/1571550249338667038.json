@@ -129,7 +129,7 @@
         "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1571550249338667038/1a6bc7222477d0e892900422ff39f102f54d5466fde00277c018259b92984654.png",
         "width": 780
       },
-      "locked": false,
+      "locked": true,
       "original_start_time": "2026-12-05T12:30:00Z",
       "start_time": "2026-12-05T12:30:00Z",
       "status": "scheduled"
@@ -137,5 +137,5 @@
   },
   "recurrence": null,
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:54:32Z"
+  "updated_at": "2026-12-05T12:30:39Z"
 }
