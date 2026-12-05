@@ -448,6 +448,71 @@
       "original_start_time": "2027-03-21T13:00:00Z",
       "start_time": "2027-03-21T13:00:00Z",
       "status": "scheduled"
+    },
+    "2027-04-04T13:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 4,
+            "minimum": 1
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "4 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "4 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 4,
+            "minimum": 4
+          }
+        },
+        "description": "Les dragons de l’île aux Tempêtes entraîne les \npersonnages au beau milieu d’une guerre ancestrale \nentre dragons au fil de l’exploration d’une île qui fut \nlongtemps le champ de bataille de prédilection de ces \ncréatures.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne, 6700 Arlon",
+        "name": "Les dragons de l'îles aux tempêtes",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1576015052430123038"
+      },
+      "end_time": "2027-04-04T17:00:00Z",
+      "first_observed_at": "2026-12-05T13:03:58Z",
+      "image": {
+        "height": 388,
+        "path": "history/images/1576015052430123038/38512e108ba307fb40dd5f98742de27cb3f974040508f9cfdb58fd5e3fa8abb9.png",
+        "sha256": "38512e108ba307fb40dd5f98742de27cb3f974040508f9cfdb58fd5e3fa8abb9",
+        "source_path": "/guild-events/1576015052430123038/67f5e7d75b71baa7dc7d98d25952f67a.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1576015052430123038/38512e108ba307fb40dd5f98742de27cb3f974040508f9cfdb58fd5e3fa8abb9.png",
+        "width": 970
+      },
+      "locked": false,
+      "original_start_time": "2027-04-04T13:00:00Z",
+      "start_time": "2027-04-04T13:00:00Z",
+      "status": "scheduled"
     }
   },
   "recurrence": {
@@ -469,5 +534,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:54:39Z"
+  "updated_at": "2026-12-05T13:03:58Z"
 }
