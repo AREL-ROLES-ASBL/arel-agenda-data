@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "discord_scheduled_events",
-  "generated_at": "2026-12-06T00:20:13Z",
+  "generated_at": "2026-12-06T01:00:39Z",
   "guild": {
     "id": "1350032902510870538",
     "name": "AREL-Rôles ASBL"
@@ -12,7 +12,7 @@
       "name": "test",
       "description": "test",
       "url": "https://discord.com/events/1350032902510870538/1578927093276737687",
-      "status": "scheduled",
+      "status": "active",
       "entity_type": "external",
       "start_time": "2026-12-06T01:00:00Z",
       "end_time": "2026-12-06T03:00:00Z",
