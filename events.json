@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "discord_scheduled_events",
-  "generated_at": "2026-12-06T00:14:53Z",
+  "generated_at": "2026-12-06T00:20:13Z",
   "guild": {
     "id": "1350032902510870538",
     "name": "AREL-Rôles ASBL"
@@ -19,7 +19,7 @@
       "location": "test",
       "channel": null,
       "cover_image_url": "https://cdn.discordapp.com/guild-events/1578927093276737687/4213622f19a80653f41b322b1b6b6624.png?size=1024",
-      "interested_count": 2,
+      "interested_count": 1,
       "creator_id": "449658304243826709",
       "recurrence": {
         "rule": {
@@ -80,7 +80,7 @@
         "archivable": false,
         "full_manual": false,
         "registration": {
-          "confirmed_count": 2,
+          "confirmed_count": 1,
           "maybe_count": 0,
           "waiting_count": 0,
           "mode": "open"
