@@ -1,92 +1,12 @@
 {
   "schema_version": 2,
   "source": "discord_scheduled_events",
-  "generated_at": "2026-12-06T00:06:24Z",
+  "generated_at": "2026-12-06T00:12:35Z",
   "guild": {
     "id": "1350032902510870538",
     "name": "AREL-Rôles ASBL"
   },
   "events": [
-    {
-      "id": "1578918630412910684",
-      "name": "test",
-      "description": "test",
-      "url": "https://discord.com/events/1350032902510870538/1578918630412910684",
-      "status": "scheduled",
-      "entity_type": "external",
-      "start_time": "2026-12-06T01:00:00Z",
-      "end_time": "2026-12-06T03:00:00Z",
-      "location": "test",
-      "channel": null,
-      "cover_image_url": "https://cdn.discordapp.com/guild-events/1578918630412910684/4213622f19a80653f41b322b1b6b6624.png?size=1024",
-      "interested_count": 1,
-      "creator_id": "449658304243826709",
-      "recurrence": {
-        "rule": {
-          "start": "2026-12-06T01:00:00+00:00",
-          "end": null,
-          "frequency": 2,
-          "interval": 2,
-          "by_weekday": [
-            6
-          ],
-          "by_n_weekday": null,
-          "by_month": null,
-          "by_month_day": null,
-          "by_year_day": null,
-          "count": null
-        },
-        "exceptions": [],
-        "exceptions_available": true
-      },
-      "arel": {
-        "category": "Campagne",
-        "details": [
-          {
-            "key": "universe",
-            "label": "Jeu de rôle",
-            "value": "Donjons & Dragons 5e"
-          },
-          {
-            "key": "setting",
-            "label": "Cadre",
-            "value": "Médiéval fantastique"
-          },
-          {
-            "key": "audience",
-            "label": "Public visé",
-            "value": "Débutant, Confirmé"
-          },
-          {
-            "key": "capacity",
-            "label": "Places",
-            "value": "6 personnes"
-          },
-          {
-            "key": "sessions",
-            "label": "Durée estimée",
-            "value": "7 séances"
-          }
-        ],
-        "capacity": {
-          "minimum": 5,
-          "maximum": 6
-        },
-        "sessions": {
-          "minimum": 7,
-          "maximum": 7
-        },
-        "publish": true,
-        "archivable": false,
-        "full_manual": false,
-        "registration": {
-          "confirmed_count": 1,
-          "maybe_count": 0,
-          "waiting_count": 0,
-          "mode": "open"
-        }
-      }
-    },
     {
       "id": "1556735312749658223",
       "name": "Session donjon et dragon débutant",
