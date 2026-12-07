@@ -187,7 +187,7 @@
       "locked": false,
       "original_start_time": "2026-12-17T18:30:00Z",
       "start_time": "2026-12-17T18:30:00Z",
-      "status": "scheduled"
+      "status": "cancelled"
     },
     "2026-12-31T18:30:00Z": {
       "details": {
@@ -252,7 +252,7 @@
       "locked": false,
       "original_start_time": "2026-12-31T18:30:00Z",
       "start_time": "2026-12-31T18:30:00Z",
-      "status": "scheduled"
+      "status": "cancelled"
     },
     "2027-01-14T18:30:00Z": {
       "details": {
@@ -646,7 +646,24 @@
     }
   },
   "recurrence": {
-    "exceptions": [],
+    "exceptions": [
+      {
+        "event_exception_id": "1583189537587200000",
+        "event_id": "1556579921382350958",
+        "is_canceled": true,
+        "original_start_time": "2026-12-17T18:30:00Z",
+        "scheduled_end_time": null,
+        "scheduled_start_time": null
+      },
+      {
+        "event_exception_id": "1588262967705600000",
+        "event_id": "1556579921382350958",
+        "is_canceled": true,
+        "original_start_time": "2026-12-31T18:30:00Z",
+        "scheduled_end_time": null,
+        "scheduled_start_time": null
+      }
+    ],
     "exceptions_available": true,
     "rule": {
       "by_month": null,
@@ -664,5 +681,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T22:30:39Z"
+  "updated_at": "2026-12-07T10:21:05Z"
 }
