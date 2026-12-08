@@ -36,6 +36,12 @@
       ],
       "full_manual": true,
       "publish": true,
+      "registration": {
+        "confirmed_count": 1,
+        "maybe_count": 0,
+        "mode": "closed",
+        "waiting_count": 0
+      },
       "sessions": {
         "maximum": 6,
         "minimum": 6
@@ -140,6 +146,12 @@
           ],
           "full_manual": true,
           "publish": true,
+          "registration": {
+            "confirmed_count": 1,
+            "maybe_count": 0,
+            "mode": "closed",
+            "waiting_count": 0
+          },
           "sessions": {
             "maximum": 6,
             "minimum": 6
@@ -205,6 +217,12 @@
           ],
           "full_manual": true,
           "publish": true,
+          "registration": {
+            "confirmed_count": 1,
+            "maybe_count": 0,
+            "mode": "closed",
+            "waiting_count": 0
+          },
           "sessions": {
             "maximum": 6,
             "minimum": 6
@@ -270,6 +288,12 @@
           ],
           "full_manual": true,
           "publish": true,
+          "registration": {
+            "confirmed_count": 1,
+            "maybe_count": 0,
+            "mode": "closed",
+            "waiting_count": 0
+          },
           "sessions": {
             "maximum": 6,
             "minimum": 6
@@ -335,6 +359,12 @@
           ],
           "full_manual": true,
           "publish": true,
+          "registration": {
+            "confirmed_count": 1,
+            "maybe_count": 0,
+            "mode": "closed",
+            "waiting_count": 0
+          },
           "sessions": {
             "maximum": 6,
             "minimum": 6
@@ -400,6 +430,12 @@
           ],
           "full_manual": true,
           "publish": true,
+          "registration": {
+            "confirmed_count": 1,
+            "maybe_count": 0,
+            "mode": "closed",
+            "waiting_count": 0
+          },
           "sessions": {
             "maximum": 6,
             "minimum": 6
@@ -465,6 +501,12 @@
           ],
           "full_manual": true,
           "publish": true,
+          "registration": {
+            "confirmed_count": 1,
+            "maybe_count": 0,
+            "mode": "closed",
+            "waiting_count": 0
+          },
           "sessions": {
             "maximum": 6,
             "minimum": 6
@@ -530,6 +572,12 @@
           ],
           "full_manual": true,
           "publish": true,
+          "registration": {
+            "confirmed_count": 1,
+            "maybe_count": 0,
+            "mode": "closed",
+            "waiting_count": 0
+          },
           "sessions": {
             "maximum": 6,
             "minimum": 6
@@ -595,6 +643,12 @@
           ],
           "full_manual": true,
           "publish": true,
+          "registration": {
+            "confirmed_count": 1,
+            "maybe_count": 0,
+            "mode": "closed",
+            "waiting_count": 0
+          },
           "sessions": {
             "maximum": 6,
             "minimum": 6
@@ -660,6 +714,12 @@
           ],
           "full_manual": true,
           "publish": true,
+          "registration": {
+            "confirmed_count": 1,
+            "maybe_count": 0,
+            "mode": "closed",
+            "waiting_count": 0
+          },
           "sessions": {
             "maximum": 6,
             "minimum": 6
@@ -716,5 +776,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:54:28Z"
+  "updated_at": "2026-12-08T08:58:45Z"
 }
