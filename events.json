@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "discord_scheduled_events",
-  "generated_at": "2026-12-08T07:19:40Z",
+  "generated_at": "2026-12-08T08:58:43Z",
   "guild": {
     "id": "1350032902510870538",
     "name": "AREL-Rôles ASBL"
@@ -19,7 +19,7 @@
       "location": "Mj d'Arlon",
       "channel": null,
       "cover_image_url": "https://cdn.discordapp.com/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png?size=1024",
-      "interested_count": 7,
+      "interested_count": 1,
       "creator_id": "422849578631430155",
       "recurrence": {
         "rule": {
@@ -87,7 +87,13 @@
         },
         "publish": true,
         "archivable": true,
-        "full_manual": true
+        "full_manual": true,
+        "registration": {
+          "confirmed_count": 1,
+          "maybe_count": 0,
+          "waiting_count": 0,
+          "mode": "closed"
+        }
       }
     },
     {
