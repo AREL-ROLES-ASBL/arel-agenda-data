@@ -645,6 +645,71 @@
       "original_start_time": "2027-03-24T18:30:00Z",
       "start_time": "2027-03-24T18:30:00Z",
       "status": "scheduled"
+    },
+    "2027-04-07T18:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "30 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 30,
+            "minimum": 30
+          }
+        },
+        "description": "Préparez vous à affronter les menaces des royaumes lointain",
+        "entity_type": "external",
+        "location": "MJ Arlon",
+        "name": "L'Obélisque Brisé",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1539380329083830383"
+      },
+      "end_time": "2027-04-07T19:30:00Z",
+      "first_observed_at": "2026-12-08T18:30:40Z",
+      "image": {
+        "height": 388,
+        "path": "history/images/1539380329083830383/a816cf00f08b1d7c6a3115cfa48c5f2412e148e4263291ade71a7c7b0d704ac5.png",
+        "sha256": "a816cf00f08b1d7c6a3115cfa48c5f2412e148e4263291ade71a7c7b0d704ac5",
+        "source_path": "/guild-events/1539380329083830383/d6bfc5aaaeae34d9fbea85412b73c5e8.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1539380329083830383/a816cf00f08b1d7c6a3115cfa48c5f2412e148e4263291ade71a7c7b0d704ac5.png",
+        "width": 970
+      },
+      "locked": false,
+      "original_start_time": "2027-04-07T18:30:00Z",
+      "start_time": "2027-04-07T18:30:00Z",
+      "status": "scheduled"
     }
   },
   "recurrence": {
@@ -666,5 +731,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:54:06Z"
+  "updated_at": "2026-12-08T18:30:40Z"
 }
