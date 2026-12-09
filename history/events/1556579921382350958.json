@@ -643,6 +643,71 @@
       "original_start_time": "2027-03-25T18:30:00Z",
       "start_time": "2027-03-25T18:30:00Z",
       "status": "scheduled"
+    },
+    "2027-04-08T18:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 7,
+            "minimum": 4
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval Fantaisie"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant, Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "7 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "7 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "sessions": {
+            "maximum": 7,
+            "minimum": 7
+          }
+        },
+        "description": "Bienvenue dans cette nouvelle campagne pour joueurs de niveau 1.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne, 6700 Arlon",
+        "name": "Campagne \"Les enfants disparus\"",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556579921382350958"
+      },
+      "end_time": "2027-04-08T22:30:00Z",
+      "first_observed_at": "2026-12-09T18:36:51Z",
+      "image": {
+        "height": 611,
+        "path": "history/images/1556579921382350958/a14678c5640a3b9d3567d11c713bdb5005a66e1e2491070906c403bc0b26efa6.png",
+        "sha256": "a14678c5640a3b9d3567d11c713bdb5005a66e1e2491070906c403bc0b26efa6",
+        "source_path": "/guild-events/1556579921382350958/ce0ef0e55d480b11b1468a389ab3a930.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556579921382350958/a14678c5640a3b9d3567d11c713bdb5005a66e1e2491070906c403bc0b26efa6.png",
+        "width": 1528
+      },
+      "locked": false,
+      "original_start_time": "2027-04-08T18:30:00Z",
+      "start_time": "2027-04-08T18:30:00Z",
+      "status": "scheduled"
     }
   },
   "recurrence": {
@@ -681,5 +746,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T10:21:05Z"
+  "updated_at": "2026-12-09T18:36:51Z"
 }
