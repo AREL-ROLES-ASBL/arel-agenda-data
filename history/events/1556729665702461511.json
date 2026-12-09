@@ -45,7 +45,7 @@
     "entity_type": "external",
     "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
     "name": "Campagne d'Initiation : La Légende des Cinq Anneaux",
-    "status": "active",
+    "status": "scheduled",
     "url": "https://discord.com/events/1350032902510870538/1556729665702461511"
   },
   "event_id": "1556729665702461511",
@@ -214,7 +214,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne d'Initiation : La Légende des Cinq Anneaux",
-        "status": "active",
+        "status": "scheduled",
         "url": "https://discord.com/events/1350032902510870538/1556729665702461511"
       },
       "end_time": "2026-12-23T21:30:00Z",
@@ -279,7 +279,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne d'Initiation : La Légende des Cinq Anneaux",
-        "status": "active",
+        "status": "scheduled",
         "url": "https://discord.com/events/1350032902510870538/1556729665702461511"
       },
       "end_time": "2027-01-06T21:30:00Z",
@@ -344,7 +344,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne d'Initiation : La Légende des Cinq Anneaux",
-        "status": "active",
+        "status": "scheduled",
         "url": "https://discord.com/events/1350032902510870538/1556729665702461511"
       },
       "end_time": "2027-01-20T21:30:00Z",
@@ -409,7 +409,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne d'Initiation : La Légende des Cinq Anneaux",
-        "status": "active",
+        "status": "scheduled",
         "url": "https://discord.com/events/1350032902510870538/1556729665702461511"
       },
       "end_time": "2027-02-03T21:30:00Z",
@@ -474,7 +474,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne d'Initiation : La Légende des Cinq Anneaux",
-        "status": "active",
+        "status": "scheduled",
         "url": "https://discord.com/events/1350032902510870538/1556729665702461511"
       },
       "end_time": "2027-02-17T21:30:00Z",
@@ -539,7 +539,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne d'Initiation : La Légende des Cinq Anneaux",
-        "status": "active",
+        "status": "scheduled",
         "url": "https://discord.com/events/1350032902510870538/1556729665702461511"
       },
       "end_time": "2027-03-03T21:30:00Z",
@@ -604,7 +604,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne d'Initiation : La Légende des Cinq Anneaux",
-        "status": "active",
+        "status": "scheduled",
         "url": "https://discord.com/events/1350032902510870538/1556729665702461511"
       },
       "end_time": "2027-03-17T21:30:00Z",
@@ -669,7 +669,7 @@
         "entity_type": "external",
         "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
         "name": "Campagne d'Initiation : La Légende des Cinq Anneaux",
-        "status": "active",
+        "status": "scheduled",
         "url": "https://discord.com/events/1350032902510870538/1556729665702461511"
       },
       "end_time": "2027-03-31T21:30:00Z",
@@ -707,5 +707,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T18:00:43Z"
+  "updated_at": "2026-12-09T21:30:42Z"
 }
