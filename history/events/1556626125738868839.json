@@ -685,6 +685,71 @@
       "original_start_time": "2027-03-26T17:00:00Z",
       "start_time": "2027-03-26T17:00:00Z",
       "status": "scheduled"
+    },
+    "2027-04-09T17:00:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 5,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Wrath & Glory - Warhammer 40000"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "SF dans l'univers de Warhammer 40k"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Débutant, Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "5 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "20 séances"
+            }
+          ],
+          "full_manual": false,
+          "publish": true,
+          "sessions": {
+            "maximum": 20,
+            "minimum": 20
+          }
+        },
+        "description": "Venez défendre l'Imperium de l'Humanité contre ses innombrables ennemis. Les corrupteurs du Chaos, les vils Xenos et les Hérétiques de tout poils.",
+        "entity_type": "external",
+        "location": "Maison des Jeunes, 40 Rue de la Caserne 6700 Arlon",
+        "name": "Campagne Wrath & Glory",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556626125738868839"
+      },
+      "end_time": "2027-04-09T21:00:00Z",
+      "first_observed_at": "2026-12-10T17:20:44Z",
+      "image": {
+        "height": 238,
+        "path": "history/images/1556626125738868839/207a2173d5e7820c23cfb30639b6142c84a3bcfd2d1c5cac54dc38d87c858855.png",
+        "sha256": "207a2173d5e7820c23cfb30639b6142c84a3bcfd2d1c5cac54dc38d87c858855",
+        "source_path": "/guild-events/1556626125738868839/4cb5709e4a6520414ccd93f7c067f221.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556626125738868839/207a2173d5e7820c23cfb30639b6142c84a3bcfd2d1c5cac54dc38d87c858855.png",
+        "width": 597
+      },
+      "locked": false,
+      "original_start_time": "2027-04-09T17:00:00Z",
+      "start_time": "2027-04-09T17:00:00Z",
+      "status": "scheduled"
     }
   },
   "recurrence": {
@@ -739,5 +804,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T07:19:43Z"
+  "updated_at": "2026-12-10T17:20:44Z"
 }
