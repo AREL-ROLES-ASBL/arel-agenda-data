@@ -746,6 +746,77 @@
       "original_start_time": "2027-03-30T17:30:00Z",
       "start_time": "2027-03-30T17:30:00Z",
       "status": "scheduled"
+    },
+    "2027-04-13T17:30:00Z": {
+      "details": {
+        "arel": {
+          "archivable": true,
+          "capacity": {
+            "maximum": 6,
+            "minimum": 3
+          },
+          "category": "Campagne",
+          "details": [
+            {
+              "key": "universe",
+              "label": "Jeu de rôle",
+              "value": "Donjons & Dragons 5e"
+            },
+            {
+              "key": "setting",
+              "label": "Cadre",
+              "value": "Médiéval fantastique"
+            },
+            {
+              "key": "audience",
+              "label": "Public visé",
+              "value": "Confirmé"
+            },
+            {
+              "key": "capacity",
+              "label": "Places",
+              "value": "6 personnes"
+            },
+            {
+              "key": "sessions",
+              "label": "Durée estimée",
+              "value": "6 séances"
+            }
+          ],
+          "full_manual": true,
+          "publish": true,
+          "registration": {
+            "confirmed_count": 1,
+            "maybe_count": 0,
+            "mode": "closed",
+            "waiting_count": 0
+          },
+          "sessions": {
+            "maximum": 6,
+            "minimum": 6
+          }
+        },
+        "description": "L'ancienne Bibliothèque du mage demi-orc Lethchaunthos vient d'être redécouverte... Serez vous de taille à redécouvrir les secrets enfouis et affronter les dangers de ce lieu mystique ?",
+        "entity_type": "external",
+        "location": "Mj d'Arlon",
+        "name": "Session donjon et dragon débutant",
+        "status": "scheduled",
+        "url": "https://discord.com/events/1350032902510870538/1556735312749658223"
+      },
+      "end_time": "2027-04-13T20:00:00Z",
+      "first_observed_at": "2026-12-14T17:32:59Z",
+      "image": {
+        "height": 497,
+        "path": "history/images/1556735312749658223/e8e79ceff27c6bba4a20cd0bb82caf4c4c7016b213b45a4e18f6d57a7895a19e.png",
+        "sha256": "e8e79ceff27c6bba4a20cd0bb82caf4c4c7016b213b45a4e18f6d57a7895a19e",
+        "source_path": "/guild-events/1556735312749658223/c3e99472acda55c01847bdff6b9fd9b0.png",
+        "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556735312749658223/e8e79ceff27c6bba4a20cd0bb82caf4c4c7016b213b45a4e18f6d57a7895a19e.png",
+        "width": 1242
+      },
+      "locked": false,
+      "original_start_time": "2027-04-13T17:30:00Z",
+      "start_time": "2027-04-13T17:30:00Z",
+      "status": "scheduled"
     }
   },
   "recurrence": {
@@ -767,5 +838,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:00:35Z"
+  "updated_at": "2026-12-14T17:32:59Z"
 }
