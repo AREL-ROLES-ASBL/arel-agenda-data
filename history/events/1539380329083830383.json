@@ -45,7 +45,7 @@
     "entity_type": "external",
     "location": "MJ Arlon",
     "name": "L'Obélisque Brisé",
-    "status": "scheduled",
+    "status": "active",
     "url": "https://discord.com/events/1350032902510870538/1539380329083830383"
   },
   "event_id": "1539380329083830383",
@@ -186,7 +186,7 @@
         "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1539380329083830383/a816cf00f08b1d7c6a3115cfa48c5f2412e148e4263291ade71a7c7b0d704ac5.png",
         "width": 970
       },
-      "locked": false,
+      "locked": true,
       "original_start_time": "2026-12-16T18:30:00Z",
       "start_time": "2026-12-16T18:30:00Z",
       "status": "scheduled"
@@ -238,7 +238,7 @@
         "entity_type": "external",
         "location": "MJ Arlon",
         "name": "L'Obélisque Brisé",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1539380329083830383"
       },
       "end_time": "2026-12-30T19:30:00Z",
@@ -303,7 +303,7 @@
         "entity_type": "external",
         "location": "MJ Arlon",
         "name": "L'Obélisque Brisé",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1539380329083830383"
       },
       "end_time": "2027-01-13T19:30:00Z",
@@ -368,7 +368,7 @@
         "entity_type": "external",
         "location": "MJ Arlon",
         "name": "L'Obélisque Brisé",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1539380329083830383"
       },
       "end_time": "2027-01-27T19:30:00Z",
@@ -433,7 +433,7 @@
         "entity_type": "external",
         "location": "MJ Arlon",
         "name": "L'Obélisque Brisé",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1539380329083830383"
       },
       "end_time": "2027-02-10T19:30:00Z",
@@ -498,7 +498,7 @@
         "entity_type": "external",
         "location": "MJ Arlon",
         "name": "L'Obélisque Brisé",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1539380329083830383"
       },
       "end_time": "2027-02-24T19:30:00Z",
@@ -563,7 +563,7 @@
         "entity_type": "external",
         "location": "MJ Arlon",
         "name": "L'Obélisque Brisé",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1539380329083830383"
       },
       "end_time": "2027-03-10T19:30:00Z",
@@ -628,7 +628,7 @@
         "entity_type": "external",
         "location": "MJ Arlon",
         "name": "L'Obélisque Brisé",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1539380329083830383"
       },
       "end_time": "2027-03-24T19:30:00Z",
@@ -693,7 +693,7 @@
         "entity_type": "external",
         "location": "MJ Arlon",
         "name": "L'Obélisque Brisé",
-        "status": "scheduled",
+        "status": "active",
         "url": "https://discord.com/events/1350032902510870538/1539380329083830383"
       },
       "end_time": "2027-04-07T19:30:00Z",
@@ -731,5 +731,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-08T18:30:40Z"
+  "updated_at": "2026-12-16T18:30:42Z"
 }
