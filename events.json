@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "discord_scheduled_events",
-  "generated_at": "2026-12-10T22:30:36Z",
+  "generated_at": "2026-12-16T18:30:39Z",
   "guild": {
     "id": "1350032902510870538",
     "name": "AREL-Rôles ASBL"
@@ -12,7 +12,7 @@
       "name": "L'Obélisque Brisé",
       "description": "Préparez vous à affronter les menaces des royaumes lointain",
       "url": "https://discord.com/events/1350032902510870538/1539380329083830383",
-      "status": "scheduled",
+      "status": "active",
       "entity_type": "external",
       "start_time": "2026-12-16T18:30:00Z",
       "end_time": "2026-12-16T19:30:00Z",
