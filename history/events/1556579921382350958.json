@@ -184,7 +184,7 @@
         "url": "https://arel-roles-asbl.github.io/arel-agenda-data/history/images/1556579921382350958/a14678c5640a3b9d3567d11c713bdb5005a66e1e2491070906c403bc0b26efa6.png",
         "width": 1528
       },
-      "locked": false,
+      "locked": true,
       "original_start_time": "2026-12-17T18:30:00Z",
       "start_time": "2026-12-17T18:30:00Z",
       "status": "cancelled"
@@ -713,14 +713,6 @@
   "recurrence": {
     "exceptions": [
       {
-        "event_exception_id": "1583189537587200000",
-        "event_id": "1556579921382350958",
-        "is_canceled": true,
-        "original_start_time": "2026-12-17T18:30:00Z",
-        "scheduled_end_time": null,
-        "scheduled_start_time": null
-      },
-      {
         "event_exception_id": "1588262967705600000",
         "event_id": "1556579921382350958",
         "is_canceled": true,
@@ -746,5 +738,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-09T18:36:51Z"
+  "updated_at": "2026-12-17T18:30:44Z"
 }
